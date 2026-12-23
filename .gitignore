@@ -1,0 +1,13 @@
+
+# Ambiente virtual
+.venv/
+
+# Variáveis de ambiente e chaves
+.env
+
+# Arquivos Python temporários
+__pycache__/
+*.pyc
+
+# Configurações locais do Jupyter
+.ipynb_checkpoints/
